@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.login-container{
+    display: flex;
+    height: 100vh;
+    background-color: bisque;
+    overflow: hidden;
+}
+.left-pannel{
+    flex: 1;
+    margin: 15px;
+    border-radius: 25px;
+    overflow: hidden;
+    position: relative;
+}
+/* .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block; */
+
+
+
+
+
